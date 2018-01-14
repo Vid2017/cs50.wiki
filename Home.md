@@ -11,6 +11,8 @@ char *crypt(const char *key, const char *salt);
 printf statements through the code were meant to help me visualize what was happening
 */
 
+
+
 int main (int argc, char* argv[])
 {
     if (argc != 2)
